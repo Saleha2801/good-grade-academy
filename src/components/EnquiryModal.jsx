@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Send, MessageCircle, AlertCircle, CheckCircle2, User, Phone, BookOpen, MessageSquare } from 'lucide-react';
+import { X, Send, MessageCircle, AlertCircle, CheckCircle2, User, Phone, BookOpen, Clock } from 'lucide-react';
 import { academyInfo, formatEnquiryWhatsAppMessage, createWhatsAppUrl } from '../config/academyInfo';
 
 export default function EnquiryModal({ isOpen, onClose, preselectedCourse = '' }) {
@@ -109,13 +109,13 @@ export default function EnquiryModal({ isOpen, onClose, preselectedCourse = '' }
     >
       <div className="bg-white rounded-2xl shadow-2xl max-w-lg w-full overflow-hidden border border-slate-200 transform transition-all flex flex-col max-h-[92vh]">
         {/* Header */}
-        <div className="bg-linear-to-r from-[#0f2c59] to-[#0369a1] px-6 py-5 text-white flex items-center justify-between shrink-0">
+        <div className="bg-linear-to-r from-[#0f2c59] to-[#0369a1] px-5 py-4 sm:px-6 sm:py-5 text-white flex items-center justify-between shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
               <MessageCircle className="w-5 h-5 text-emerald-400" />
             </div>
             <div>
-              <h3 id="enquiry-modal-title" className="text-lg font-bold leading-tight">
+              <h3 id="enquiry-modal-title" className="text-base sm:text-lg font-bold leading-tight">
                 Enquire with Good Grade Academy
               </h3>
               <p className="text-xs text-sky-100 font-medium mt-0.5">
@@ -134,7 +134,7 @@ export default function EnquiryModal({ isOpen, onClose, preselectedCourse = '' }
         </div>
 
         {/* Content Body */}
-        <div className="p-6 overflow-y-auto">
+        <div className="p-4 sm:p-6 overflow-y-auto">
           {submitted ? (
             <div className="py-6 text-center space-y-4">
               <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto">
@@ -172,13 +172,26 @@ export default function EnquiryModal({ isOpen, onClose, preselectedCourse = '' }
               </div>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-4" noValidate>
-              <p className="text-xs text-slate-500 bg-sky-50/80 p-2.5 rounded-lg border border-sky-100 flex items-start gap-2">
-                <AlertCircle className="w-4 h-4 text-sky-600 shrink-0 mt-0.5" />
-                <span>
-                  Submit to open WhatsApp with a pre-filled enquiry for quick counseling and course guidance.
-                </span>
-              </p>
+            <form onSubmit={handleSubmit} className="space-y-3.5 sm:space-y-4" noValidate>
+              <div className="space-y-2">
+                <p className="text-xs text-slate-500 bg-sky-50/80 p-2.5 rounded-lg border border-sky-100 flex items-start gap-2">
+                  <AlertCircle className="w-4 h-4 text-sky-600 shrink-0 mt-0.5" />
+                  <span>
+                    Submit to open WhatsApp with a pre-filled enquiry for quick counseling and course guidance.
+                  </span>
+                </p>
+                <div className="text-xs text-amber-950 bg-amber-50/80 p-2.5 rounded-lg border border-amber-200/80 flex items-start gap-2">
+                  <Clock className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                  <div>
+                    <span className="font-bold block text-[11px] uppercase tracking-wider text-amber-800">
+                      {academyInfo.workingHours.offlineEnquiryTitle}
+                    </span>
+                    <span className="font-semibold">
+                      {academyInfo.workingHours.offlineEnquiry}
+                    </span>
+                  </div>
+                </div>
+              </div>
 
               {/* 1. Student Name */}
               <div>

@@ -26,9 +26,9 @@ export default function Footer({ onOpenEnquiry }) {
   };
 
   return (
-    <footer className="bg-white border-t border-slate-200/80 pt-16 pb-12 text-slate-600">
+    <footer className="bg-white border-t border-slate-200/80 pt-12 pb-20 sm:pt-16 sm:pb-12 text-slate-600">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 pb-12 border-b border-slate-200/80">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 sm:pb-12 border-b border-slate-200/80">
           {/* Column 1: Brand details & Tagline */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
@@ -163,6 +163,7 @@ export default function Footer({ onOpenEnquiry }) {
                   <p className="text-emerald-800 font-bold">{academyInfo.workingHours.slot1}</p>
                   <p className="text-emerald-800 font-bold">{academyInfo.workingHours.slot2}</p>
                   <p className="pt-0.5 text-rose-600 font-bold">{academyInfo.workingHours.sunday}</p>
+                  <p className="pt-1 text-amber-800 font-semibold">{academyInfo.workingHours.offlineEnquiry}</p>
                 </div>
               </li>
             </ul>

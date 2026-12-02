@@ -17,6 +17,7 @@ export const academyInfo = {
   // Brand Details
   name: "Good Grade Academy",
   tagline: "Learn Today | Grow Tomorrow",
+  websiteUrl: "https://good-grade-academy.vercel.app/",
   logoUrl: "/images/good-grade-logo.jpeg",
   established: "Since 2017",
   experience: "9+ Years of Academic Experience",
@@ -63,6 +64,9 @@ export const academyInfo = {
     slot2: "4:00 PM to 8:00 PM",
     sundayTitle: "Sunday",
     sunday: "Sunday: Holiday",
+    offlineEnquiryTitle: "Offline Enquiry Hours",
+    offlineEnquiryShort: "Every Sunday: 11:00 AM – 2:00 PM",
+    offlineEnquiry: "Offline enquiries are available every Sunday from 11:00 AM to 2:00 PM.",
   },
 
   // Admissions & New Batches Configuration (Configurable batch-start date)

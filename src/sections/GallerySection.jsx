@@ -32,23 +32,23 @@ export default function GallerySection({ onOpenLightbox }) {
   };
 
   return (
-    <section id="gallery" className="py-20 sm:py-28 bg-white relative">
+    <section id="gallery" className="py-12 sm:py-28 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3 mb-10">
+        <div className="text-center max-w-3xl mx-auto space-y-2.5 sm:space-y-3 mb-7 sm:mb-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-bold uppercase tracking-wider">
             <ImageIcon className="w-3.5 h-3.5 text-sky-600" />
             <span>Visual Showcase</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
-            Academy Gallery & Admissions
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
+            Academy Gallery &amp; Admissions
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+          <p className="text-sm sm:text-lg text-slate-600 leading-relaxed font-normal">
             Explore our official admission notices, course announcements, and upcoming batch highlights.
           </p>
 
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-500 text-xs max-w-lg mx-auto">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-500 text-[11px] sm:text-xs max-w-lg mx-auto">
             <Info className="w-3.5 h-3.5 text-sky-600 shrink-0" />
             <span>
               Official Good Grade Academy verified materials only. No generic or AI-generated stock photography.
@@ -57,7 +57,7 @@ export default function GallerySection({ onOpenLightbox }) {
         </div>
 
         {/* Modular Category Tabs */}
-        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-8 sm:mb-12">
           {galleryCategories.map((cat) => {
             const isActive = activeTab === cat.id;
             return (
@@ -149,9 +149,9 @@ export default function GallerySection({ onOpenLightbox }) {
                   {/* Card Description Footer */}
                   <div className="p-4 bg-white border-t border-slate-100 flex flex-col justify-between grow">
                     <div>
-                      <h4 className="text-sm font-extrabold text-[#0f2c59] leading-snug line-clamp-2 group-hover:text-sky-700 transition-colors">
+                      <h3 className="text-sm font-extrabold text-[#0f2c59] leading-snug line-clamp-2 group-hover:text-sky-700 transition-colors">
                         {item.title}
-                      </h4>
+                      </h3>
                       <p className="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
                         {item.description}
                       </p>

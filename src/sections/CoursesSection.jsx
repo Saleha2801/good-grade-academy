@@ -24,27 +24,27 @@ export default function CoursesSection({ onOpenEnquiry }) {
   const { admissions, courseOfferings, features } = academyInfo;
 
   return (
-    <section id="courses" className="py-20 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
+    <section id="courses" className="py-12 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3 mb-12 sm:mb-16">
+        <div className="text-center max-w-3xl mx-auto space-y-2.5 sm:space-y-3 mb-8 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-bold uppercase tracking-wider">
             <BookOpen className="w-3.5 h-3.5 text-sky-600" />
             <span>Academic Offerings</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f2c59] tracking-tight">
-            Courses & Curriculum
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f2c59] tracking-tight">
+            Courses &amp; Curriculum
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-            Specialized coaching for school excellence (1st to 10th SSC), higher secondary streams (11th Science & Commerce), and targeted MHCET competitive entrance preparation.
+          <p className="text-sm sm:text-lg text-slate-600 leading-relaxed font-normal">
+            Specialized coaching for school excellence (1st to 10th SSC), higher secondary streams (11th Science &amp; Commerce), and targeted MHCET competitive entrance preparation.
           </p>
         </div>
 
         {/* ========================================================= */}
         {/* PROMINENT ELEGANT ADMISSIONS OPEN 2026–27 HIGHLIGHT */}
         {/* ========================================================= */}
-        <div className="mb-16 bg-linear-to-br from-white via-emerald-50/40 to-sky-50/50 rounded-3xl p-6 sm:p-10 border-2 border-emerald-300/80 shadow-md relative overflow-hidden">
+        <div className="mb-10 sm:mb-16 bg-linear-to-br from-white via-emerald-50/40 to-sky-50/50 rounded-2xl sm:rounded-3xl p-5 sm:p-10 border-2 border-emerald-300/80 shadow-md relative overflow-hidden">
           <div className="absolute top-0 left-0 right-0 h-1.5 bg-linear-to-r from-emerald-500 via-teal-500 to-sky-600"></div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -89,21 +89,24 @@ export default function CoursesSection({ onOpenEnquiry }) {
               </div>
             </div>
 
-            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center items-stretch lg:items-end">
+            <div className="lg:col-span-4 flex flex-col gap-3 justify-center items-stretch lg:items-end">
               <button
                 type="button"
                 onClick={() => onOpenEnquiry('Admissions Open 2026–27')}
-                className="px-7 py-3.5 font-bold text-sm text-white bg-linear-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2 group shrink-0"
+                className="px-6 py-3 sm:px-7 sm:py-3.5 font-bold text-sm text-white bg-linear-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2 group shrink-0"
               >
                 <span>Enquire Now for Admissions</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
-              <div className="p-3 bg-white/90 rounded-xl border border-slate-200/80 text-center lg:text-right">
+              <div className="p-3 bg-white/90 rounded-xl border border-slate-200/80 text-center lg:text-right space-y-1">
                 <span className="block text-xs font-extrabold text-slate-800">
                   Batches Start: {admissions?.batchStartDate || '15 November 2026'}
                 </span>
                 <span className="block text-[11px] text-slate-500 font-medium">
                   Small batch sizes • Limited seats available
+                </span>
+                <span className="block text-[11px] text-amber-800 font-semibold pt-1 border-t border-slate-100">
+                  {academyInfo.workingHours.offlineEnquiry}
                 </span>
               </div>
             </div>
@@ -113,13 +116,13 @@ export default function CoursesSection({ onOpenEnquiry }) {
         {/* ========================================================= */}
         {/* RETAINED: PRIMARY SCHOOL PROGRAM CARD (1st TO 10th SSC) */}
         {/* ========================================================= */}
-        <div className="mb-20">
-          <div className="mb-6 flex items-center justify-between">
+        <div className="mb-12 sm:mb-20">
+          <div className="mb-4 sm:mb-6 flex items-center justify-between">
             <div>
               <span className="text-xs font-extrabold text-emerald-700 uppercase tracking-wider block">
                 Foundational School Education
               </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0f2c59] tracking-tight">
+              <h3 className="text-xl sm:text-3xl font-extrabold text-[#0f2c59] tracking-tight">
                 Classes 1st to 10th Standard (All Subjects)
               </h3>
             </div>
@@ -128,7 +131,7 @@ export default function CoursesSection({ onOpenEnquiry }) {
             </span>
           </div>
 
-          <div className="bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-10 relative overflow-hidden">
+          <div className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 shadow-md p-5 sm:p-10 relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-1.5 bg-linear-to-r from-emerald-600 via-teal-600 to-sky-600"></div>
             
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -232,13 +235,13 @@ export default function CoursesSection({ onOpenEnquiry }) {
         {/* ========================================================= */}
         {/* NEW COURSES: HIGHER SECONDARY & MHCET PREPARATION */}
         {/* ========================================================= */}
-        <div className="mb-20">
-          <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
+        <div className="mb-12 sm:mb-20">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 space-y-2">
             <span className="text-xs font-extrabold text-emerald-700 uppercase tracking-wider">
-              Senior Secondary & Competitive Entrance
+              Senior Secondary &amp; Competitive Entrance
             </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0f2c59] tracking-tight">
-              Higher Secondary & Entrance Coaching
+            <h3 className="text-xl sm:text-3xl font-extrabold text-[#0f2c59] tracking-tight">
+              Higher Secondary &amp; Entrance Coaching
             </h3>
             <p className="text-xs sm:text-sm text-slate-500">
               Structured stream guidance under Maharashtra State Board and specialized MHCET competitive preparation.

@@ -96,22 +96,22 @@ export default function Navbar({ onOpenEnquiry }) {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-200 ${
         isOpen
-          ? 'bg-white shadow-xl py-3 border-b border-slate-200'
+          ? 'bg-white shadow-xl py-2 sm:py-3 border-b border-slate-200'
           : isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80 py-2.5'
-          : 'bg-white/80 backdrop-blur-xs border-b border-slate-100 py-3.5'
+          ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80 py-2 lg:py-2.5'
+          : 'bg-white/90 sm:bg-white/80 backdrop-blur-xs border-b border-slate-100 py-2.5 lg:py-3.5'
       }`}
     >
       {/* Top Navbar Row */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
-        <div className="flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 relative z-20">
+        <div className="flex items-center justify-between gap-2">
           {/* Brand Logo & Name */}
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
-            className="flex items-center gap-3 group focus:outline-hidden focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg p-1"
+            className="flex items-center gap-2 sm:gap-3 group focus:outline-hidden focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg p-0.5 sm:p-1 min-w-0"
           >
-            <div className="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white shadow-xs border border-slate-200 p-0.5 overflow-hidden flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
+            <div className="w-9 h-9 sm:w-11 sm:h-11 lg:w-13 lg:h-13 rounded-full bg-white shadow-xs border border-slate-200 p-0.5 overflow-hidden flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
               <img
                 src={academyInfo.logoUrl}
                 alt={`${academyInfo.name} Official Logo`}
@@ -119,11 +119,11 @@ export default function Navbar({ onOpenEnquiry }) {
                 loading="eager"
               />
             </div>
-            <div className="flex flex-col">
-              <span className="font-extrabold text-lg sm:text-xl text-[#0f2c59] tracking-tight leading-tight group-hover:text-sky-700 transition-colors">
+            <div className="flex flex-col min-w-0">
+              <span className="font-extrabold text-[15px] sm:text-lg lg:text-xl text-[#0f2c59] tracking-tight leading-tight group-hover:text-sky-700 transition-colors truncate">
                 {academyInfo.name}
               </span>
-              <span className="text-[11px] sm:text-xs font-semibold text-emerald-700 tracking-wide">
+              <span className="text-[10px] sm:text-[11px] lg:text-xs font-semibold text-emerald-700 tracking-wide truncate">
                 {academyInfo.tagline}
               </span>
             </div>
@@ -172,22 +172,22 @@ export default function Navbar({ onOpenEnquiry }) {
           </div>
 
           {/* Mobile Hamburger & Enquire Buttons */}
-          <div className="flex lg:hidden items-center gap-2">
+          <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={() => onOpenEnquiry()}
-              className="px-3 py-1.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg shadow-2xs transition-colors"
+              className="px-2.5 py-1.5 sm:px-3 sm:py-1.5 text-[11px] sm:text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg shadow-2xs transition-colors"
             >
               Enquire
             </button>
             <button
               type="button"
               onClick={() => setIsOpen((prev) => !prev)}
-              className="p-2 rounded-lg text-slate-700 hover:text-[#0f2c59] hover:bg-slate-100 focus:outline-hidden focus:ring-2 focus:ring-emerald-500 transition-colors"
+              className="p-1.5 sm:p-2 rounded-lg text-slate-700 hover:text-[#0f2c59] hover:bg-slate-100 focus:outline-hidden focus:ring-2 focus:ring-emerald-500 transition-colors"
               aria-expanded={isOpen}
               aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
             >
-              {isOpen ? <X className="w-6 h-6 text-[#0f2c59]" /> : <Menu className="w-6 h-6 text-[#0f2c59]" />}
+              {isOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6 text-[#0f2c59]" /> : <Menu className="w-5 h-5 sm:w-6 sm:h-6 text-[#0f2c59]" />}
             </button>
           </div>
         </div>

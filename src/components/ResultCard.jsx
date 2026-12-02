@@ -44,9 +44,9 @@ export default function ResultCard({ student }) {
 
       {/* Card Info: Name & Percentage (NO BATCH) */}
       <div className="p-3.5 sm:p-4 text-center bg-white border-t border-slate-100 flex flex-col justify-center grow">
-        <h4 className="text-sm sm:text-base font-extrabold text-[#0f2c59] tracking-tight leading-tight line-clamp-1 group-hover:text-emerald-700 transition-colors">
+        <h3 className="text-sm sm:text-base font-extrabold text-[#0f2c59] tracking-tight leading-tight line-clamp-1 group-hover:text-emerald-700 transition-colors">
           {student.name}
-        </h4>
+        </h3>
         <div className="mt-1 flex items-center justify-center gap-1 text-emerald-700 font-bold text-xs sm:text-sm">
           <span>Score:</span>
           <span className="font-extrabold text-slate-900">{student.percentage}%</span>

@@ -70,24 +70,24 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
+    <section id="contact" className="py-12 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <div className="text-center max-w-3xl mx-auto space-y-2.5 sm:space-y-3 mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold uppercase tracking-wider">
             <Compass className="w-3.5 h-3.5 text-emerald-600" />
             <span>Connect With Us</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
             Get in Touch with Good Grade Academy
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+          <p className="text-sm sm:text-lg text-slate-600 leading-relaxed font-normal">
             Have questions regarding courses, syllabus, or batch timings? Reach out directly via call, WhatsApp, or the enquiry form below.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Left Column: Direct Contact Cards & Information (5 cols on lg) */}
           <div className="lg:col-span-5 space-y-5">
@@ -129,7 +129,7 @@ export default function ContactSection() {
             </div>
 
             {/* Working Hours Card */}
-            <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-2xs space-y-4">
+            <div className="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-2xs space-y-4">
               <div className="flex items-center gap-2.5 text-[#0f2c59]">
                 <div className="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
                   <Clock className="w-5 h-5" />
@@ -141,8 +141,8 @@ export default function ContactSection() {
               
               <div className="space-y-3 text-sm">
                 <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-                  <span className="font-extrabold text-slate-900 block text-xs uppercase tracking-wider text-slate-500 mb-1.5">
-                    Monday – Saturday
+                  <span className="font-extrabold block text-xs uppercase tracking-wider text-slate-500 mb-1.5">
+                    Monday – Saturday (Regular Classes)
                   </span>
                   <div className="space-y-1 font-bold text-emerald-800 text-sm sm:text-base">
                     <p>11:00 AM – 1:30 PM</p>
@@ -152,13 +152,33 @@ export default function ContactSection() {
 
                 <div className="p-3 rounded-xl bg-rose-50/70 border border-rose-100/90 flex items-center justify-between">
                   <span className="font-bold text-slate-700 text-xs uppercase tracking-wider">
-                    Sunday
+                    Sunday (Regular Classes)
                   </span>
                   <span className="font-extrabold text-rose-600 text-sm">
                     Holiday
                   </span>
                 </div>
               </div>
+            </div>
+
+            {/* Offline Enquiry Hours Card */}
+            <div className="bg-amber-50/70 rounded-2xl p-5 border border-amber-200/90 shadow-2xs space-y-2">
+              <div className="flex items-center gap-2.5 text-[#0f2c59]">
+                <div className="w-9 h-9 rounded-xl bg-white text-amber-600 border border-amber-200 flex items-center justify-center shrink-0">
+                  <Clock className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="text-sm sm:text-base font-bold text-[#0f2c59] leading-tight">
+                    {academyInfo.workingHours.offlineEnquiryTitle}
+                  </h3>
+                  <span className="text-[11px] font-semibold text-amber-800">
+                    Walk-in Admissions &amp; Counseling
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed pt-1">
+                {academyInfo.workingHours.offlineEnquiry}
+              </p>
             </div>
 
             {/* Official Email Contact Card */}
@@ -324,16 +344,20 @@ export default function ContactSection() {
                   </div>
 
                   {/* Submit CTA */}
-                  <div className="pt-2">
+                  <div className="pt-2 space-y-2.5">
                     <button
                       type="submit"
-                      className="w-full py-3.5 px-6 font-bold text-white bg-linear-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
+                      className="w-full py-3.5 px-6 font-bold text-sm sm:text-base text-white bg-linear-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
                     >
                       <span>Connect with Academy via WhatsApp</span>
                       <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </button>
-                    <p className="text-[11px] text-center text-slate-400 mt-2">
-                      Temporary Testing Desk: {academyInfo.whatsapp.display}. Directly connected to official admissions coordinator.
+                    <div className="p-2.5 rounded-xl bg-amber-50/70 border border-amber-200/80 flex items-center justify-center gap-2 text-center text-[11px] sm:text-xs font-semibold text-amber-950">
+                      <Clock className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                      <span>{academyInfo.workingHours.offlineEnquiry}</span>
+                    </div>
+                    <p className="text-[11px] text-center text-slate-400">
+                      WhatsApp Enquiry Desk: {academyInfo.whatsapp.display}. Directly connected to official admissions coordinator.
                     </p>
                   </div>
 

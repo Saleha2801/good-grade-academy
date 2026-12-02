@@ -58,6 +58,25 @@ export default function AdminPage({ onNavigateHome }) {
 
   const configured = isSupabaseConfigured();
 
+  // Keep the admin route private from search engine indexing
+  useEffect(() => {
+    const previousTitle = document.title;
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    const previousRobots = robotsMeta ? robotsMeta.getAttribute('content') : null;
+
+    document.title = 'Admin Portal | Good Grade Academy';
+    if (robotsMeta) {
+      robotsMeta.setAttribute('content', 'noindex, nofollow');
+    }
+
+    return () => {
+      document.title = previousTitle;
+      if (robotsMeta && previousRobots) {
+        robotsMeta.setAttribute('content', previousRobots);
+      }
+    };
+  }, []);
+
   // Load reviews for authenticated admin
   const loadReviews = useCallback(async () => {
     setLoadingReviews(true);

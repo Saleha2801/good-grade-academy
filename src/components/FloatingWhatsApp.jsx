@@ -10,9 +10,9 @@ export default function FloatingWhatsApp() {
   return (
     <aside
       aria-label="Direct WhatsApp Assistant"
-      className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 flex items-end flex-col gap-2 pointer-events-auto"
+      className="fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] right-3 sm:bottom-6 sm:right-6 z-30 flex items-end flex-col gap-2 pointer-events-auto"
     >
-      {/* Optional gentle callout tooltip */}
+      {/* Optional gentle callout tooltip on tablet/desktop */}
       {showTooltip && (
         <div className="relative bg-white text-slate-800 text-xs py-2 px-3.5 rounded-2xl shadow-lg border border-slate-200/90 max-w-[210px] hidden sm:flex items-center gap-2 animate-in fade-in slide-in-from-bottom-2 duration-300">
           <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></div>
@@ -33,19 +33,20 @@ export default function FloatingWhatsApp() {
         </div>
       )}
 
-      {/* Floating CTA Button */}
+      {/* Floating CTA Button: Compact circular FAB on small phones, full support pill on sm+ */}
       <a
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="group relative flex items-center gap-2.5 bg-linear-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white pl-3.5 pr-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 active:translate-y-0 focus:outline-hidden focus:ring-3 focus:ring-emerald-400"
+        className="group relative flex items-center justify-center sm:justify-start gap-2.5 bg-linear-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white w-11 h-11 sm:w-auto sm:h-auto sm:pl-3.5 sm:pr-4 sm:py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 active:translate-y-0 focus:outline-hidden focus:ring-3 focus:ring-emerald-400"
         aria-label={`Chat with Good Grade Academy on WhatsApp: ${academyInfo.whatsapp.display}`}
+        title={`Chat on WhatsApp (${academyInfo.whatsapp.display})`}
       >
-        <div className="relative flex items-center justify-center">
+        <div className="relative flex items-center justify-center shrink-0">
           <MessageCircle className="w-6 h-6 fill-white text-emerald-600" />
           <span className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 bg-amber-400 border-2 border-emerald-600 rounded-full"></span>
         </div>
-        <div className="flex flex-col text-left">
+        <div className="hidden sm:flex flex-col text-left">
           <span className="text-[11px] font-semibold text-emerald-100 uppercase tracking-wider leading-none">
             Online Support
           </span>

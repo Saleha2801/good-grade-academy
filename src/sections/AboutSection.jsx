@@ -15,25 +15,25 @@ import { academyInfo } from '../config/academyInfo';
 
 export default function AboutSection({ onOpenEnquiry }) {
   return (
-    <section id="about" className="py-20 sm:py-28 bg-white relative">
+    <section id="about" className="py-12 sm:py-28 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <div className="text-center max-w-3xl mx-auto space-y-2.5 sm:space-y-3 mb-8 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold uppercase tracking-wider">
             <Compass className="w-3.5 h-3.5 text-emerald-600" />
             <span>About Good Grade Academy</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
             Dedicated Academic Guidance <span className="text-emerald-700">{academyInfo.established}</span>
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+          <p className="text-sm sm:text-lg text-slate-600 leading-relaxed font-normal">
             Good Grade Academy has been conducting classes since 2017, building strong academic foundations through student-focused education and personal attention.
           </p>
         </div>
 
         {/* Narrative & Visual Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center mb-4 sm:mb-16">
           
           {/* Left Column: Visual Showcase (5 cols on lg) */}
           <div className="lg:col-span-5 relative order-2 lg:order-1">

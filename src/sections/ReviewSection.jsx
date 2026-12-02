@@ -28,20 +28,20 @@ export default function ReviewSection({
     : '5.0';
 
   return (
-    <section id="review" className="py-20 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
+    <section id="review" className="py-12 sm:py-28 bg-slate-50/70 border-t border-slate-200/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header with "Write a Review" CTA */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div className="space-y-3 max-w-2xl">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-12">
+          <div className="space-y-2.5 sm:space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold uppercase tracking-wider">
               <MessageSquare className="w-3.5 h-3.5 text-emerald-600" />
-              <span>Student & Parent Voice</span>
+              <span>Student &amp; Parent Voice</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
-              Community Experiences & Feedback
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f2c59] tracking-tight">
+              Community Experiences &amp; Feedback
             </h2>
-            <p className="text-base text-slate-600 leading-relaxed font-normal">
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
               Read authentic feedback from students and parents regarding concept clarity, regular test tracking, and mentorship.
             </p>
           </div>
